@@ -1,0 +1,64 @@
+name: flutter_openchatkit_app
+description: Flutter chat app powered by OpenChatKit via Cloud Functions
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.6
+  cloud_functions: ^4.5.8
+  firebase_analytics: ^10.7.4
+
+  # State Management
+  get: ^4.6.6
+
+  # HTTP & Streaming
+  http: ^1.1.2
+  dio: ^5.4.0
+  stream_channel: ^2.1.2
+
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.2
+
+  # UI
+  flutter_chat_ui: ^1.6.12
+  flutter_chat_types: ^3.6.2
+  cached_network_image: ^3.3.1
+  flutter_markdown: ^0.6.18
+  lottie: ^3.0.0
+  shimmer: ^3.0.0
+  flutter_animate: ^4.3.0
+
+  # Utilities
+  uuid: ^4.2.2
+  intl: ^0.19.0
+  logger: ^2.0.2+1
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+  connectivity_plus: ^5.0.2
+  package_info_plus: ^5.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.7
+  hive_generator: ^2.0.1
+  flutter_lints: ^3.0.1
+  mockito: ^5.4.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/config/
